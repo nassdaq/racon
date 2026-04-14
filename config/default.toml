@@ -1,0 +1,11 @@
+[memory]
+data_dir = "~/.racon"
+max_elements = 100000
+hnsw_max_nb_connection = 16
+hnsw_ef_construction = 200
+hnsw_ef_search = 48
+recall_k = 3
+
+[embeddings]
+model_repo = "sentence-transformers/all-MiniLM-L6-v2"
+dim = 384
